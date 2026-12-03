@@ -1,12 +1,24 @@
-# Billi
+<div align="center">
 
-Class alarms, tasks and daily GATE study, with a cat. A multi-page web app on Supabase.
+# Billi 🐱
+
+**Class alarms, tasks and daily GATE study, with a cat. Web app + Android, on Supabase.**
+
+[![Live](https://img.shields.io/badge/live-billi--study.netlify.app-00C7B7?logo=netlify&logoColor=white)](https://billi-study.netlify.app)
+[![Android](https://img.shields.io/badge/Android-Capacitor_8-3DDC84?logo=android&logoColor=white)](https://capacitorjs.com)
+[![Supabase](https://img.shields.io/badge/backend-Supabase-3FCF8E?logo=supabase&logoColor=white)](https://supabase.com)
+[![Gemini](https://img.shields.io/badge/AI-Gemini-8E75B2?logo=googlegemini&logoColor=white)](https://ai.google.dev)
+[![GATE 2027](https://img.shields.io/badge/GATE_2027-30_papers-E11D48)](#-features)
+[![JavaScript](https://img.shields.io/badge/vanilla-JavaScript-F7DF1E?logo=javascript&logoColor=black)](#)
+
+</div>
+
+---
 
 ## 📱 Android APK Download
 
 You can download and install the Android app directly on your phone:
-- **Direct APK in Repo**: [`android/app/build/outputs/apk/debug/app-debug.apk`](file:///c:/Users/chilk/Downloads/billi%20(1)/billi/android/app/build/outputs/apk/debug/app-debug.apk)
-- **Automated CI/CD Builds**: Built automatically on every push via [GitHub Actions](https://github.com/chilkotiKartik/BILLI/actions) and downloadable under the **Artifacts** tab.
+- **Latest debug APK**: built by GitHub Actions on every push; open the latest run in [Actions](https://github.com/chilkotiKartik/BILLI/actions) and download it from **Artifacts**.
 
 ## ✨ Features
 
